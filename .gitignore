@@ -1,0 +1,6 @@
+# Secrets - never commit. Pinata JWT lives here.
+.env
+.env.*
+
+# Node tooling
+node_modules/
